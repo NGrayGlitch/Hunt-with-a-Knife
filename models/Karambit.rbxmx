@@ -1,0 +1,2828 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Tool" referent="RBX196">
+		<Properties>
+			<string name="Name">Karambit</string>
+			<string name="ToolTip">Karambit</string>
+			<bool name="RequiresHandle">true</bool>
+			<bool name="CanBeDropped">false</bool>
+			<CoordinateFrame name="Grip"><X>0.102419238</X><Y>0</Y><Z>0.054743033</Z><R00>0</R00><R01>0.986034419</R01><R02>0.166541659</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.166541659</R21><R22>-0.986034419</R22></CoordinateFrame>
+		</Properties>
+		<Item class="Model" referent="RBX70">
+			<Properties>
+				<string name="Name">Klinge</string>
+			</Properties>
+			<Item class="WedgePart" referent="RBX2">
+				<Properties>
+					<string name="Name">Klingenblatt_1</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.118717448</Y><Z>0.20093573</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.304</X><Y>0.9525</Y><Z>0</Z><R00>0</R00><R01>-0.965154877</R01><R02>0.261679315</R02><R10>0</R10><R11>0.261679315</R11><R12>0.965154877</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX3">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX2</Ref>
+						<CoordinateFrame name="C0"><X>-2.04717009</X><Y>0</Y><Z>1.39075873</Z><R00>0</R00><R01>-0.990850512</R01><R02>0.134963935</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.134963935</R21><R22>-0.990850512</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX4">
+				<Properties>
+					<string name="Name">Klingenblatt_2</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.118717448</Y><Z>0.0933175625</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.2655</X><Y>1.0945</Y><Z>0</Z><R00>0</R00><R01>-0.965154877</R01><R02>-0.261679315</R02><R10>0</R10><R11>0.261679315</R11><R12>-0.965154877</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX5">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX4</Ref>
+						<CoordinateFrame name="C0"><X>-2.0273133</X><Y>0</Y><Z>1.24497822</Z><R00>0</R00><R01>-0.990850512</R01><R02>-0.134963935</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.134963935</R21><R22>0.990850512</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX6">
+				<Properties>
+					<string name="Name">Klingenblatt_3</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.130182761</Y><Z>0.268563677</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.8855</X><Y>2.3435</Y><Z>0</Z><R00>0</R00><R01>0.345705359</R01><R02>-0.938343117</R02><R10>0</R10><R11>0.938343117</R11><R12>0.345705359</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX7">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX6</Ref>
+						<CoordinateFrame name="C0"><X>-0.819999025</X><Y>0</Y><Z>-0.171635076</Z><R00>0</R00><R01>0.221747005</R01><R02>-0.975104233</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.975104233</R21><R22>-0.221747005</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX8">
+				<Properties>
+					<string name="Name">Klingenblatt_4</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.130182761</Y><Z>0.278144654</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.142</X><Y>2.438</Y><Z>0</Z><R00>0</R00><R01>0.345705359</R01><R02>0.938343117</R02><R10>0</R10><R11>0.938343117</R11><R12>-0.345705359</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX9">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX8</Ref>
+						<CoordinateFrame name="C0"><X>-1.08654783</X><Y>0</Y><Z>-0.232250543</Z><R00>0</R00><R01>0.221747005</R01><R02>0.975104233</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.975104233</R21><R22>0.221747005</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX10">
+				<Properties>
+					<string name="Name">Klingenblatt_5</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.140088274</Y><Z>0.056367326</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.2655</X><Y>1.0945</Y><Z>0</Z><R00>0</R00><R01>0.999822048</R01><R02>-0.0188645669</R02><R10>0</R10><R11>0.0188645669</R11><R12>0.999822048</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX11">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_5</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX10</Ref>
+						<CoordinateFrame name="C0"><X>-2.0273133</X><Y>0</Y><Z>1.24497822</Z><R00>0</R00><R01>0.989031027</R01><R02>-0.14770791</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.14770791</R21><R22>-0.989031027</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX12">
+				<Properties>
+					<string name="Name">Klingenblatt_6</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.140088274</Y><Z>0.314698706</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.269</X><Y>1.28</Y><Z>0</Z><R00>0</R00><R01>0.999822048</R01><R02>0.0188645669</R02><R10>0</R10><R11>0.0188645669</R11><R12>-0.999822048</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX13">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_6</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX12</Ref>
+						<CoordinateFrame name="C0"><X>-2.054718</X><Y>0</Y><Z>1.06148031</Z><R00>0</R00><R01>0.989031027</R01><R02>0.14770791</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.14770791</R21><R22>0.989031027</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX14">
+				<Properties>
+					<string name="Name">Klingenblatt_7</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.21168134</Y><Z>0.169233597</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.136</X><Y>1.2455</Y><Z>0</Z><R00>0</R00><R01>0.905737652</R01><R02>-0.423838773</R02><R10>0</R10><R11>0.423838773</R11><R12>0.905737652</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX15">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_7</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX14</Ref>
+						<CoordinateFrame name="C0"><X>-1.91837835</X><Y>0</Y><Z>1.07853175</Z><R00>0</R00><R01>0.843481653</R01><R02>-0.537157985</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.537157985</R21><R22>-0.843481653</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX16">
+				<Properties>
+					<string name="Name">Klingenblatt_8</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.21168134</Y><Z>0.175237012</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.209</X><Y>1.4015</Y><Z>0</Z><R00>0</R00><R01>0.905737652</R01><R02>0.423838773</R02><R10>0</R10><R11>0.423838773</R11><R12>-0.905737652</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX17">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_8</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX16</Ref>
+						<CoordinateFrame name="C0"><X>-2.01089592</X><Y>0</Y><Z>0.933254434</Z><R00>0</R00><R01>0.843481653</R01><R02>0.537157985</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.537157985</R21><R22>0.843481653</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX18">
+				<Properties>
+					<string name="Name">Klingenblatt_9</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.231135346</Y><Z>0.318749827</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.282</X><Y>1.6235</Y><Z>0</Z><R00>0</R00><R01>-0.94995921</R01><R02>0.312373974</R02><R10>0</R10><R11>-0.312373974</R11><R12>-0.94995921</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX19">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_9</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX18</Ref>
+						<CoordinateFrame name="C0"><X>-2.11192907</X><Y>0</Y><Z>0.722528778</Z><R00>0</R00><R01>-0.901715216</R01><R02>0.43233051</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.43233051</R21><R22>0.901715216</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX20">
+				<Properties>
+					<string name="Name">Klingenblatt_10</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.231135346</Y><Z>0.148638663</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.209</X><Y>1.4015</Y><Z>0</Z><R00>0</R00><R01>-0.94995921</R01><R02>-0.312373974</R02><R10>0</R10><R11>-0.312373974</R11><R12>0.94995921</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX21">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_10</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX20</Ref>
+						<CoordinateFrame name="C0"><X>-2.01089592</X><Y>0</Y><Z>0.933254434</Z><R00>0</R00><R01>-0.901715216</R01><R02>-0.43233051</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.43233051</R21><R22>-0.901715216</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX22">
+				<Properties>
+					<string name="Name">Klingenblatt_11</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.296832299</Y><Z>0.182405006</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.9635</X><Y>1.5</Y><Z>0</Z><R00>0</R00><R01>0.94995921</R01><R02>-0.312373974</R02><R10>0</R10><R11>0.312373974</R11><R12>0.94995921</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX23">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_11</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX22</Ref>
+						<CoordinateFrame name="C0"><X>-1.7801568</X><Y>0</Y><Z>0.803902361</Z><R00>0</R00><R01>0.901715216</R01><R02>-0.43233051</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.43233051</R21><R22>-0.901715216</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX24">
+				<Properties>
+					<string name="Name">Klingenblatt_12</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.296832299</Y><Z>0.284983484</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.0365</X><Y>1.722</Y><Z>0</Z><R00>0</R00><R01>0.94995921</R01><R02>0.312373974</R02><R10>0</R10><R11>0.312373974</R11><R12>-0.94995921</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX25">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_12</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX24</Ref>
+						<CoordinateFrame name="C0"><X>-1.88118995</X><Y>0</Y><Z>0.593176705</Z><R00>0</R00><R01>0.901715216</R01><R02>0.43233051</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.43233051</R21><R22>0.901715216</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX26">
+				<Properties>
+					<string name="Name">Klingenblatt_13</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.239951411</Y><Z>0.13426958</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.149</X><Y>1.9275</Y><Z>0</Z><R00>0</R00><R01>-0.877160482</R01><R02>0.480197344</R02><R10>0</R10><R11>-0.480197344</R11><R12>-0.877160482</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX27">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_13</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX26</Ref>
+						<CoordinateFrame name="C0"><X>-2.01926405</X><Y>0</Y><Z>0.40390958</Z><R00>0</R00><R01>-0.807871738</R01><R02>0.589358341</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.589358341</R21><R22>0.807871738</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX28">
+				<Properties>
+					<string name="Name">Klingenblatt_14</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.239951411</Y><Z>0.33428778</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.0365</X><Y>1.722</Y><Z>0</Z><R00>0</R00><R01>-0.877160482</R01><R02>-0.480197344</R02><R10>0</R10><R11>-0.480197344</R11><R12>0.877160482</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX29">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_14</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX28</Ref>
+						<CoordinateFrame name="C0"><X>-1.88118995</X><Y>0</Y><Z>0.593176705</Z><R00>0</R00><R01>-0.807871738</R01><R02>-0.589358341</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.589358341</R21><R22>-0.807871738</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX30">
+				<Properties>
+					<string name="Name">Klingenblatt_15</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.221273477</Y><Z>0.219995564</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.78</X><Y>2.08</Y><Z>0</Z><R00>0</R00><R01>0.69590717</R01><R02>-0.71813175</R02><R10>0</R10><R11>0.71813175</R11><R12>0.69590717</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX31">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_15</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX30</Ref>
+						<CoordinateFrame name="C0"><X>-0.68138303</X><Y>0</Y><Z>0.0760504223</Z><R00>0</R00><R01>0.597434192</R01><R02>-0.801917942</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.801917942</R21><R22>-0.597434192</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX32">
+				<Properties>
+					<string name="Name">Klingenblatt_16</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.221273477</Y><Z>0.499928043</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.0385</X><Y>2.3305</Y><Z>0</Z><R00>0</R00><R01>0.69590717</R01><R02>0.71813175</R02><R10>0</R10><R11>0.71813175</R11><R12>-0.69590717</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX33">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_16</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX32</Ref>
+						<CoordinateFrame name="C0"><X>-0.970042859</X><Y>0</Y><Z>-0.139003067</Z><R00>0</R00><R01>0.597434192</R01><R02>0.801917942</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.801917942</R21><R22>0.597434192</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX34">
+				<Properties>
+					<string name="Name">Klingenblatt_17</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.120938127</Y><Z>0.302719291</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.5835</X><Y>2.322</Y><Z>0</Z><R00>0</R00><R01>-0.57727429</R01><R02>-0.816550301</R02><R10>0</R10><R11>0.816550301</R11><R12>-0.57727429</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX35">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_17</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX34</Ref>
+						<CoordinateFrame name="C0"><X>-1.50939076</X><Y>0</Y><Z>-0.0602560435</Z><R00>0</R00><R01>-0.6778037</R01><R02>-0.735242915</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.735242915</R21><R22>0.6778037</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX36">
+				<Properties>
+					<string name="Name">Klingenblatt_18</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.120938127</Y><Z>0.294916886</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.8275</X><Y>2.1495</Y><Z>0</Z><R00>0</R00><R01>-0.57727429</R01><R02>0.816550301</R02><R10>0</R10><R11>0.816550301</R11><R12>0.57727429</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX37">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_18</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX36</Ref>
+						<CoordinateFrame name="C0"><X>-1.72909464</X><Y>0</Y><Z>0.142283963</Z><R00>0</R00><R01>-0.6778037</R01><R02>0.735242915</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.735242915</R21><R22>-0.6778037</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX38">
+				<Properties>
+					<string name="Name">Klingenblatt_19</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.144274723</Y><Z>0.43339336</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.0345</X><Y>1.822</Y><Z>0</Z><R00>0</R00><R01>0.113838458</R01><R02>0.993499273</R02><R10>0</R10><R11>-0.993499273</R11><R12>0.113838458</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX39">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_19</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX38</Ref>
+						<CoordinateFrame name="C0"><X>-0.900467597</X><Y>0</Y><Z>0.364730526</Z><R00>0</R00><R01>0.24107217</R01><R02>0.970507191</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.970507191</R21><R22>-0.24107217</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX40">
+				<Properties>
+					<string name="Name">Klingenblatt_20</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.144274723</Y><Z>0.0497474063</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.7945</X><Y>1.8495</Y><Z>0</Z><R00>0</R00><R01>0.113838458</R01><R02>-0.993499273</R02><R10>0</R10><R11>-0.993499273</R11><R12>-0.113838458</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX41">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_20</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX40</Ref>
+						<CoordinateFrame name="C0"><X>-0.666021803</X><Y>0</Y><Z>0.30649463</Z><R00>0</R00><R01>0.24107217</R01><R02>-0.970507191</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.970507191</R21><R22>0.24107217</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX42">
+				<Properties>
+					<string name="Name">Klingenblatt_21</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.373532688</Y><Z>0.306428346</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.018</X><Y>1.8965</Y><Z>0</Z><R00>0</R00><R01>-0.69590717</R01><R02>-0.71813175</R02><R10>0</R10><R11>-0.71813175</R11><R12>0.69590717</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX43">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_21</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX42</Ref>
+						<CoordinateFrame name="C0"><X>-0.893717799</X><Y>0</Y><Z>0.288724341</Z><R00>0</R00><R01>-0.597434192</R01><R02>-0.801917942</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.801917942</R21><R22>-0.597434192</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX44">
+				<Properties>
+					<string name="Name">Klingenblatt_22</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.373532688</Y><Z>0.413495261</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.2765</X><Y>2.147</Y><Z>0</Z><R00>0</R00><R01>-0.69590717</R01><R02>0.71813175</R02><R10>0</R10><R11>-0.71813175</R11><R12>-0.69590717</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX45">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_22</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX44</Ref>
+						<CoordinateFrame name="C0"><X>-1.18237763</X><Y>0</Y><Z>0.0736708514</Z><R00>0</R00><R01>-0.597434192</R01><R02>0.801917942</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.801917942</R21><R22>0.597434192</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX46">
+				<Properties>
+					<string name="Name">Klingenblatt_23</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.295334792</Y><Z>0.249121177</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.447</X><Y>1.829</Y><Z>0</Z><R00>0</R00><R01>0.881315114</R01><R02>0.472529015</R02><R10>0</R10><R11>-0.472529015</R11><R12>0.881315114</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX47">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_23</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX46</Ref>
+						<CoordinateFrame name="C0"><X>-1.31042287</X><Y>0</Y><Z>0.411011429</Z><R00>0</R00><R01>0.934916194</R01><R02>0.354868582</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.354868582</R21><R22>-0.934916194</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX48">
+				<Properties>
+					<string name="Name">Klingenblatt_24</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.295334792</Y><Z>0.47252763</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.2765</X><Y>2.147</Y><Z>0</Z><R00>0</R00><R01>0.881315114</R01><R02>-0.472529015</R02><R10>0</R10><R11>-0.472529015</R11><R12>-0.881315114</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX49">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_24</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX48</Ref>
+						<CoordinateFrame name="C0"><X>-1.18237763</X><Y>0</Y><Z>0.0736708514</Z><R00>0</R00><R01>0.934916194</R01><R02>-0.354868582</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.354868582</R21><R22>0.934916194</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX50">
+				<Properties>
+					<string name="Name">Klingenblatt_25</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0838565788</Y><Z>0.118714254</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.36</X><Y>2.3925</Y><Z>0</Z><R00>0</R00><R01>-0.881315114</R01><R02>-0.472529015</R02><R10>0</R10><R11>0.472529015</R11><R12>-0.881315114</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX51">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_25</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX50</Ref>
+						<CoordinateFrame name="C0"><X>-1.29685508</X><Y>0</Y><Z>-0.159003628</Z><R00>0</R00><R01>-0.934916194</R01><R02>-0.354868582</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.354868582</R21><R22>0.934916194</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX52">
+				<Properties>
+					<string name="Name">Klingenblatt_26</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0838565788</Y><Z>0.602934552</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.5305</X><Y>2.0745</Y><Z>0</Z><R00>0</R00><R01>-0.881315114</R01><R02>0.472529015</R02><R10>0</R10><R11>0.472529015</R11><R12>0.881315114</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX53">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_26</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX52</Ref>
+						<CoordinateFrame name="C0"><X>-1.42490032</X><Y>0</Y><Z>0.17833695</Z><R00>0</R00><R01>-0.934916194</R01><R02>0.354868582</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.354868582</R21><R22>-0.934916194</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX54">
+				<Properties>
+					<string name="Name">Klingenblatt_27</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.338163523</Y><Z>0.492762043</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.669</X><Y>2.1875</Y><Z>0</Z><R00>0</R00><R01>-0.93800611</R01><R02>-0.34661872</R02><R10>0</R10><R11>0.34661872</R11><R12>-0.93800611</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX55">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_27</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX54</Ref>
+						<CoordinateFrame name="C0"><X>-1.57682238</X><Y>0</Y><Z>0.0841512853</Z><R00>0</R00><R01>-0.974887889</R01><R02>-0.222696214</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.222696214</R21><R22>0.974887889</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX56">
+				<Properties>
+					<string name="Name">Klingenblatt_28</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.338163523</Y><Z>0.115975995</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.7745</X><Y>1.902</Y><Z>0</Z><R00>0</R00><R01>-0.93800611</R01><R02>0.34661872</R02><R10>0</R10><R11>0.34661872</R11><R12>0.93800611</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX57">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_28</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX56</Ref>
+						<CoordinateFrame name="C0"><X>-1.64460421</X><Y>0</Y><Z>0.380876956</Z><R00>0</R00><R01>-0.974887889</R01><R02>0.222696214</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.222696214</R21><R22>-0.974887889</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX58">
+				<Properties>
+					<string name="Name">Klingenblatt_29</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.237215262</Y><Z>0.119540451</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.7435</X><Y>1.711</Y><Z>0</Z><R00>0</R00><R01>0.987083399</R01><R02>-0.160207253</R02><R10>0</R10><R11>0.160207253</R11><R12>0.987083399</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX59">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_29</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX58</Ref>
+						<CoordinateFrame name="C0"><X>-1.58921974</X><Y>0</Y><Z>0.566280734</Z><R00>0</R00><R01>0.958162258</R01><R02>-0.286225589</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.286225589</R21><R22>-0.958162258</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX60">
+				<Properties>
+					<string name="Name">Klingenblatt_30</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.237215262</Y><Z>0.267458257</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.7745</X><Y>1.902</Y><Z>0</Z><R00>0</R00><R01>0.987083399</R01><R02>0.160207253</R02><R10>0</R10><R11>0.160207253</R11><R12>-0.987083399</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX61">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_30</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX60</Ref>
+						<CoordinateFrame name="C0"><X>-1.64460421</X><Y>0</Y><Z>0.380876956</Z><R00>0</R00><R01>0.958162258</R01><R02>0.286225589</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.286225589</R21><R22>0.958162258</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX62">
+				<Properties>
+					<string name="Name">Klingenblatt_31</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.114000381</Y><Z>0.0220207454</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.9675</X><Y>1.995</Y><Z>0</Z><R00>0</R00><R01>-0.987083399</R01><R02>0.160207253</R02><R10>0</R10><R11>-0.160207253</R11><R12>-0.987083399</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX63">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_31</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX62</Ref>
+						<CoordinateFrame name="C0"><X>-1.84799024</X><Y>0</Y><Z>0.313555928</Z><R00>0</R00><R01>-0.958162258</R01><R02>0.286225589</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.286225589</R21><R22>0.958162258</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX64">
+				<Properties>
+					<string name="Name">Klingenblatt_32</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.114000381</Y><Z>0.364977963</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.9365</X><Y>1.804</Y><Z>0</Z><R00>0</R00><R01>-0.987083399</R01><R02>-0.160207253</R02><R10>0</R10><R11>-0.160207253</R11><R12>0.987083399</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX65">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_32</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX64</Ref>
+						<CoordinateFrame name="C0"><X>-1.79260577</X><Y>0</Y><Z>0.498959706</Z><R00>0</R00><R01>-0.958162258</R01><R02>-0.286225589</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.286225589</R21><R22>-0.958162258</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX66">
+				<Properties>
+					<string name="Name">Klingenblatt_33</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0142330493</Y><Z>0.382102631</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.9365</X><Y>1.804</Y><Z>0</Z><R00>0</R00><R01>0.877160482</R01><R02>-0.480197344</R02><R10>0</R10><R11>0.480197344</R11><R12>0.877160482</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX67">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_33</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX66</Ref>
+						<CoordinateFrame name="C0"><X>-1.79260577</X><Y>0</Y><Z>0.498959706</Z><R00>0</R00><R01>0.807871738</R01><R02>-0.589358341</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.589358341</R21><R22>-0.807871738</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX68">
+				<Properties>
+					<string name="Name">Klingenblatt_34</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0142330493</Y><Z>0.0864547298</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.049</X><Y>2.0095</Y><Z>0</Z><R00>0</R00><R01>0.877160482</R01><R02>0.480197344</R02><R10>0</R10><R11>0.480197344</R11><R12>-0.877160482</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX69">
+					<Properties>
+						<string name="Name">Weld_Klingenblatt_34</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX68</Ref>
+						<CoordinateFrame name="C0"><X>-1.93067987</X><Y>0</Y><Z>0.309692581</Z><R00>0</R00><R01>0.807871738</R01><R02>0.589358341</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.589358341</R21><R22>0.807871738</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="Model" referent="RBX87">
+			<Properties>
+				<string name="Name">Zacken</string>
+			</Properties>
+			<Item class="WedgePart" referent="RBX71">
+				<Properties>
+					<string name="Name">Zacke1_1</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0746389361</Y><Z>0.132246093</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.018</X><Y>2.093</Y><Z>0</Z><R00>0</R00><R01>-0.937477612</R01><R02>-0.348045581</R02><R10>0</R10><R11>0.348045581</R11><R12>-0.937477612</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX72">
+					<Properties>
+						<string name="Name">Weld_Zacke1_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX71</Ref>
+						<CoordinateFrame name="C0"><X>-1.91071249</X><Y>0</Y><Z>0.222890775</Z><R00>0</R00><R01>-0.974547908</R01><R02>-0.224179336</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.224179336</R21><R22>0.974547908</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX73">
+				<Properties>
+					<string name="Name">Zacke1_2</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0746389361</Y><Z>0.0458914939</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-2.049</X><Y>2.0095</Y><Z>0</Z><R00>0</R00><R01>-0.937477612</R01><R02>0.348045581</R02><R10>0</R10><R11>0.348045581</R11><R12>0.937477612</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX74">
+					<Properties>
+						<string name="Name">Weld_Zacke1_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX73</Ref>
+						<CoordinateFrame name="C0"><X>-1.93067987</X><Y>0</Y><Z>0.309692581</Z><R00>0</R00><R01>-0.974547908</R01><R02>0.224179336</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.224179336</R21><R22>-0.974547908</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX75">
+				<Properties>
+					<string name="Name">Zacke2_1</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0685429657</Y><Z>0.168741998</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.411</X><Y>2.489</Y><Z>0</Z><R00>0</R00><R01>0.599322106</R01><R02>-0.800507972</R02><R10>0</R10><R11>-0.800507972</R11><R12>-0.599322106</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX76">
+					<Properties>
+						<string name="Name">Weld_Zacke2_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX75</Ref>
+						<CoordinateFrame name="C0"><X>-1.35987961</X><Y>0</Y><Z>-0.248116807</Z><R00>0</R00><R01>0.697597384</R01><R02>-0.716489979</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.716489979</R21><R22>0.697597384</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX77">
+				<Properties>
+					<string name="Name">Zacke2_2</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0685429657</Y><Z>0.303458172</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.6</X><Y>2.3475</Y><Z>0</Z><R00>0</R00><R01>0.599322106</R01><R02>0.800507972</R02><R10>0</R10><R11>-0.800507972</R11><R12>0.599322106</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX78">
+					<Properties>
+						<string name="Name">Weld_Zacke2_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX77</Ref>
+						<CoordinateFrame name="C0"><X>-1.52904295</X><Y>0</Y><Z>-0.0834140053</Z><R00>0</R00><R01>0.697597384</R01><R02>0.716489979</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.716489979</R21><R22>-0.697597384</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX79">
+				<Properties>
+					<string name="Name">Zacke2_3</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0572882409</Y><Z>0.0202004319</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.4415</X><Y>2.3855</Y><Z>0</Z><R00>0</R00><R01>-0.2331409</R01><R02>-0.972442965</R02><R10>0</R10><R11>0.972442965</R11><R12>-0.2331409</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX80">
+					<Properties>
+						<string name="Name">Weld_Zacke2_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX79</Ref>
+						<CoordinateFrame name="C0"><X>-1.37677069</X><Y>0</Y><Z>-0.141546683</Z><R00>0</R00><R01>-0.356660651</R01><R02>-0.934234007</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.934234007</R21><R22>0.356660651</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX81">
+				<Properties>
+					<string name="Name">Zacke2_4</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.0572882409</Y><Z>0.305782696</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.6</X><Y>2.3475</Y><Z>0</Z><R00>0</R00><R01>-0.2331409</R01><R02>0.972442965</R02><R10>0</R10><R11>0.972442965</R11><R12>0.2331409</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX82">
+					<Properties>
+						<string name="Name">Weld_Zacke2_4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX81</Ref>
+						<CoordinateFrame name="C0"><X>-1.52904295</X><Y>0</Y><Z>-0.0834140053</Z><R00>0</R00><R01>-0.356660651</R01><R02>0.934234007</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.934234007</R21><R22>-0.356660651</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX83">
+				<Properties>
+					<string name="Name">Zacke3_1</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.157432733</Y><Z>0.140174657</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.0655</X><Y>2.5235</Y><Z>0</Z><R00>0</R00><R01>-0.0846622626</R01><R02>-0.996409706</R02><R10>0</R10><R11>0.996409706</R11><R12>-0.0846622626</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX84">
+					<Properties>
+						<string name="Name">Weld_Zacke3_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX83</Ref>
+						<CoordinateFrame name="C0"><X>-1.02171881</X><Y>0</Y><Z>-0.326906224</Z><R00>0</R00><R01>-0.21251536</R01><R02>-0.977157726</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.977157726</R21><R22>0.21251536</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX85">
+				<Properties>
+					<string name="Name">Zacke3_2</string>
+					<Vector3 name="size"><X>0.16</X><Y>0.157432733</Y><Z>0.166927932</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.2185</X><Y>2.5105</Y><Z>0</Z><R00>0</R00><R01>-0.0846622626</R01><R02>0.996409706</R02><R10>0</R10><R11>0.996409706</R11><R12>0.0846622626</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4289243312</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX86">
+					<Properties>
+						<string name="Name">Weld_Zacke3_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX85</Ref>
+						<CoordinateFrame name="C0"><X>-1.17176264</X><Y>0</Y><Z>-0.294274215</Z><R00>0</R00><R01>-0.21251536</R01><R02>0.977157726</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.977157726</R21><R22>-0.21251536</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="Model" referent="RBX98">
+			<Properties>
+				<string name="Name">Gravur</string>
+			</Properties>
+			<Item class="Part" referent="RBX88">
+				<Properties>
+					<string name="Name">Diagonale</string>
+					<Vector3 name="size"><X>0.464813941</X><Y>0.2</Y><Z>0.065</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.727</X><Y>2.042</Y><Z>0</Z><R00>0.593785976</R00><R01>0</R01><R02>0.804623026</R02><R10>0.804623026</R10><R11>0</R11><R12>-0.593785976</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4283058770</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX89">
+					<Properties>
+						<string name="Name">Weld_Diagonale</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX88</Ref>
+						<CoordinateFrame name="C0"><X>-1.61556459</X><Y>0</Y><Z>0.235918511</Z><R00>0.485007133</R00><R01>0</R01><R02>0.874510195</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.874510195</R20><R21>0</R21><R22>0.485007133</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX90">
+				<Properties>
+					<string name="Name">Oben</string>
+					<Vector3 name="size"><X>0.342861488</X><Y>0.212</Y><Z>0.062</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.4475</X><Y>2.2585</Y><Z>0</Z><R00>0.97707095</R00><R01>0</R01><R02>0.212913968</R02><R10>0.212913968</R10><R11>0</R11><R12>-0.97707095</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4283058770</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX91">
+					<Properties>
+						<string name="Name">Weld_Oben</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX90</Ref>
+						<CoordinateFrame name="C0"><X>-1.36633449</X><Y>0</Y><Z>-0.0148340717</Z><R00>0.941433068</R00><R01>0</R01><R02>0.337199907</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.337199907</R20><R21>0</R21><R22>0.941433068</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX92">
+				<Properties>
+					<string name="Name">Rechts</string>
+					<Vector3 name="size"><X>0.162788206</X><Y>0.2</Y><Z>0.051</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.32</X><Y>2.222</Y><Z>0</Z><R00>-0.442292484</R00><R01>0</R01><R02>-0.896870871</R02><R10>-0.896870871</R10><R11>0</R11><R12>0.442292484</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4283058770</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX93">
+					<Properties>
+						<string name="Name">Weld_Rechts</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX92</Ref>
+						<CoordinateFrame name="C0"><X>-1.23519083</X><Y>0</Y><Z>0.00491028417</Z><R00>-0.322877718</R00><R01>0</R01><R02>-0.94644069</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.94644069</R20><R21>0</R21><R22>-0.322877718</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX94">
+				<Properties>
+					<string name="Name">Mitte</string>
+					<Vector3 name="size"><X>0.373600054</X><Y>0.212</Y><Z>0.047</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.3925</X><Y>2.073</Y><Z>0</Z><R00>0.993040543</R00><R01>0</R01><R02>-0.117773002</R02><R10>-0.117773002</R10><R11>0</R11><R12>-0.993040543</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4283058770</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX95">
+					<Properties>
+						<string name="Name">Weld_Mitte</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX94</Ref>
+						<CoordinateFrame name="C0"><X>-1.28786026</X><Y>0</Y><Z>0.162019103</Z><R00>0.999935729</R00><R01>0</R01><R02>0.011337453</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.011337453</R20><R21>0</R21><R22>0.999935729</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX96">
+				<Properties>
+					<string name="Name">Unten</string>
+					<Vector3 name="size"><X>0.169257201</X><Y>0.2</Y><Z>0.044</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.602</X><Y>2.033</Y><Z>0</Z><R00>-0.579000477</R00><R01>0</R01><R02>-0.815327203</R02><R10>-0.815327203</R10><R11>0</R11><R12>0.579000477</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4283058770</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX97">
+					<Properties>
+						<string name="Name">Weld_Unten</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX96</Ref>
+						<CoordinateFrame name="C0"><X>-1.49044819</X><Y>0</Y><Z>0.228715286</Z><R00>-0.468964123</R00><R01>0</R01><R02>-0.883217217</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.883217217</R20><R21>0</R21><R22>-0.468964123</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="Model" referent="RBX111">
+			<Properties>
+				<string name="Name">Schnabel</string>
+			</Properties>
+			<Item class="WedgePart" referent="RBX99">
+				<Properties>
+					<string name="Name">Schnabel_1</string>
+					<Vector3 name="size"><X>0.36</X><Y>0.206509347</Y><Z>0.267415201</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.069</X><Y>2.2105</Y><Z>0</Z><R00>0</R00><R01>0.723672636</R01><R02>0.690143402</R02><R10>0</R10><R11>-0.690143402</R11><R12>0.723672636</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4287512528</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX100">
+					<Properties>
+						<string name="Name">Weld_Schnabel_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX99</Ref>
+						<CoordinateFrame name="C0"><X>-0.984805045</X><Y>0</Y><Z>-0.0160708587</Z><R00>0</R00><R01>0.80666885</R01><R02>0.591003694</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.591003694</R21><R22>-0.80666885</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX101">
+				<Properties>
+					<string name="Name">Schnabel_2</string>
+					<Vector3 name="size"><X>0.36</X><Y>0.206509347</Y><Z>0.0904814324</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.9455</X><Y>2.34</Y><Z>0</Z><R00>0</R00><R01>0.723672636</R01><R02>-0.690143402</R02><R10>0</R10><R11>-0.690143402</R11><R12>-0.723672636</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4287512528</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX102">
+					<Properties>
+						<string name="Name">Weld_Schnabel_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX101</Ref>
+						<CoordinateFrame name="C0"><X>-0.879045929</X><Y>0</Y><Z>-0.160422892</Z><R00>0</R00><R01>0.80666885</R01><R02>-0.591003694</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.591003694</R21><R22>0.80666885</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX103">
+				<Properties>
+					<string name="Name">Schnabel_3</string>
+					<Vector3 name="size"><X>0.36</X><Y>0.0915809451</Y><Z>0.143798228</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.8875</X><Y>2.32</Y><Z>0</Z><R00>0</R00><R01>0.922551171</R01><R02>-0.385874769</R02><R10>0</R10><R11>0.385874769</R11><R12>0.922551171</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4287512528</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX104">
+					<Properties>
+						<string name="Name">Weld_Schnabel_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX103</Ref>
+						<CoordinateFrame name="C0"><X>-0.818950244</X><Y>0</Y><Z>-0.148073453</Z><R00>0</R00><R01>0.865052903</R01><R02>-0.501680651</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.501680651</R21><R22>-0.865052903</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX105">
+				<Properties>
+					<string name="Name">Schnabel_4</string>
+					<Vector3 name="size"><X>0.36</X><Y>0.0915809451</Y><Z>0.08166352</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.931</X><Y>2.424</Y><Z>0</Z><R00>0</R00><R01>0.922551171</R01><R02>0.385874769</R02><R10>0</R10><R11>0.385874769</R11><R12>-0.922551171</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4287512528</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX106">
+					<Properties>
+						<string name="Name">Weld_Schnabel_4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX105</Ref>
+						<CoordinateFrame name="C0"><X>-0.875505143</X><Y>0</Y><Z>-0.245591623</Z><R00>0</R00><R01>0.865052903</R01><R02>0.501680651</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.501680651</R21><R22>0.865052903</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX107">
+				<Properties>
+					<string name="Name">Auge</string>
+					<Vector3 name="size"><X>0.0797558775</X><Y>0.42</Y><Z>0.029</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.0455</X><Y>2.322</Y><Z>0</Z><R00>0.865140001</R00><R01>0</R01><R02>0.501530436</R02><R10>0.501530436</R10><R11>0</R11><R12>-0.865140001</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4278979598</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX108">
+					<Properties>
+						<string name="Name">Weld_Auge</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX107</Ref>
+						<CoordinateFrame name="C0"><X>-0.975887645</X><Y>0</Y><Z>-0.129670947</Z><R00>0.793199251</R00><R01>0</R01><R02>0.608962189</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.608962189</R20><R21>0</R21><R22>0.793199251</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX109">
+				<Properties>
+					<string name="Name">Kehle</string>
+					<Vector3 name="size"><X>0.412021844</X><Y>0.22</Y><Z>0.051</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-1.0235</X><Y>2.1565</Y><Z>0</Z><R00>0.997519927</R00><R01>0</R01><R02>-0.0703846177</R02><R10>-0.0703846177</R10><R11>0</R11><R12>-0.997519927</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4282002500</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX110">
+					<Properties>
+						<string name="Name">Weld_Kehle</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX109</Ref>
+						<CoordinateFrame name="C0"><X>-0.932718063</X><Y>0</Y><Z>0.0316071896</Z><R00>0.998263434</R00><R01>0</R01><R02>0.0589076886</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.0589076886</R20><R21>0</R21><R22>0.998263434</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="Model" referent="RBX170">
+			<Properties>
+				<string name="Name">Griff</string>
+			</Properties>
+			<Item class="Part" referent="RBX112">
+				<Properties>
+					<string name="Name">Oberkante_1</string>
+					<Vector3 name="size"><X>0.305332567</X><Y>0.38</Y><Z>0.109</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.71648596</X><Y>2.43285334</Y><Z>0</Z><R00>0.866906303</R00><R01>0</R01><R02>0.498471124</R02><R10>0.498471124</R10><R11>0</R11><R12>-0.866906303</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4284492444</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX113">
+					<Properties>
+						<string name="Name">Weld_Oberkante_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX112</Ref>
+						<CoordinateFrame name="C0"><X>-0.663926417</X><Y>0</Y><Z>-0.282048419</Z><R00>0.795345514</R00><R01>0</R01><R02>0.606156345</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.606156345</R20><R21>0</R21><R22>0.795345514</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX114">
+				<Properties>
+					<string name="Name">Oberkante_2</string>
+					<Vector3 name="size"><X>0.155395456</X><Y>0.392</Y><Z>0.109</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.56398596</X><Y>2.55635334</Y><Z>0</Z><R00>0.512176336</R00><R01>0</R01><R02>0.858880318</R02><R10>0.858880318</R10><R11>0</R11><R12>-0.512176336</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4284492444</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX115">
+					<Properties>
+						<string name="Name">Weld_Oberkante_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX114</Ref>
+						<CoordinateFrame name="C0"><X>-0.528635555</X><Y>0</Y><Z>-0.424192298</Z><R00>0.397079137</R00><R01>0</R01><R02>0.917784375</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.917784375</R20><R21>0</R21><R22>0.397079137</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX116">
+				<Properties>
+					<string name="Name">Oberkante_3</string>
+					<Vector3 name="size"><X>0.495488648</X><Y>0.38</Y><Z>0.109</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.325919833</X><Y>2.58555375</Y><Z>0</Z><R00>0.999013806</R00><R01>0</R01><R02>-0.0444006136</R02><R10>-0.0444006136</R10><R11>0</R11><R12>-0.999013806</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4287512528</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX117">
+					<Properties>
+						<string name="Name">Weld_Oberkante_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX116</Ref>
+						<CoordinateFrame name="C0"><X>-0.296326863</X><Y>0</Y><Z>-0.483864873</Z><R00>0.996392267</R00><R01>0</R01><R02>0.084867251</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.084867251</R20><R21>0</R21><R22>0.996392267</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX118">
+				<Properties>
+					<string name="Name">Oberkante_4</string>
+					<Vector3 name="size"><X>0.466126592</X><Y>0.392</Y><Z>0.109</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.128546451</X><Y>2.50470398</Y><Z>0</Z><R00>0.950385598</R00><R01>0</R01><R02>-0.311074293</R02><R10>-0.311074293</R10><R11>0</R11><R12>-0.950385598</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4290286308</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX119">
+					<Properties>
+						<string name="Name">Weld_Oberkante_4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX118</Ref>
+						<CoordinateFrame name="C0"><X>0.164772312</X><Y>0</Y><Z>-0.462327945</Z><R00>0.982577819</R00><R01>0</R01><R02>-0.185851634</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.185851634</R20><R21>0</R21><R22>0.982577819</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX120">
+				<Properties>
+					<string name="Name">Oberkante_5</string>
+					<Vector3 name="size"><X>0.400284899</X><Y>0.38</Y><Z>0.109</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.509680171</X><Y>2.33343567</Y><Z>0</Z><R00>0.854391463</R00><R01>0</R01><R02>-0.519629896</R02><R10>-0.519629896</R10><R11>0</R11><R12>-0.854391463</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX121">
+					<Properties>
+						<string name="Name">Weld_Oberkante_5</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX120</Ref>
+						<CoordinateFrame name="C0"><X>0.564818036</X><Y>0</Y><Z>-0.341666567</Z><R00>0.914294728</R00><R01>0</R01><R02>-0.405049565</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.405049565</R20><R21>0</R21><R22>0.914294728</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX122">
+				<Properties>
+					<string name="Name">Rahmen_1</string>
+					<Vector3 name="size"><X>0.499865982</X><Y>0.34</Y><Z>0.4</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.633464074</X><Y>2.27706021</Y><Z>0</Z><R00>0.742198936</R00><R01>0</R01><R02>0.670179632</R02><R10>0.670179632</R10><R11>0</R11><R12>-0.742198936</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX123">
+					<Properties>
+						<string name="Name">Weld_Rahmen_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX122</Ref>
+						<CoordinateFrame name="C0"><X>-0.561497421</X><Y>0</Y><Z>-0.138269306</Z><R00>0.649526001</R00><R01>0</R01><R02>0.760339381</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.760339381</R20><R21>0</R21><R22>0.649526001</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX124">
+				<Properties>
+					<string name="Name">Rahmen_2</string>
+					<Vector3 name="size"><X>0.950396233</X><Y>0.352</Y><Z>0.4</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.145197097</X><Y>2.31910865</Y><Z>0</Z><R00>0.986956774</R00><R01>0</R01><R02>-0.160985487</R02><R10>-0.160985487</R10><R11>0</R11><R12>-0.986956774</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX125">
+					<Properties>
+						<string name="Name">Weld_Rahmen_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX124</Ref>
+						<CoordinateFrame name="C0"><X>-0.082736894</X><Y>0</Y><Z>-0.242964426</Z><R00>0.999478258</R00><R01>0</R01><R02>-0.0322987906</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.0322987906</R20><R21>0</R21><R22>0.999478258</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX126">
+				<Properties>
+					<string name="Name">Rahmen_3</string>
+					<Vector3 name="size"><X>0.389236432</X><Y>0.34</Y><Z>0.4</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.448232451</X><Y>2.17661924</Y><Z>0</Z><R00>0.906903802</R00><R01>0</R01><R02>-0.421337744</R02><R10>-0.421337744</R10><R11>0</R11><R12>-0.906903802</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX127">
+					<Properties>
+						<string name="Name">Weld_Rahmen_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX126</Ref>
+						<CoordinateFrame name="C0"><X>0.524117009</X><Y>0</Y><Z>-0.178232666</Z><R00>0.953686096</R00><R01>0</R01><R02>-0.30080364</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.30080364</R20><R21>0</R21><R22>0.953686096</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX128">
+				<Properties>
+					<string name="Name">Rahmen_4</string>
+					<Vector3 name="size"><X>0.412150623</X><Y>0.352</Y><Z>0.4</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.641255297</X><Y>1.99693426</Y><Z>0</Z><R00>0.507507496</R00><R01>0</R01><R02>-0.861647342</R02><R10>-0.861647342</R10><R11>0</R11><R12>-0.507507496</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX129">
+					<Properties>
+						<string name="Name">Weld_Rahmen_4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX128</Ref>
+						<CoordinateFrame name="C0"><X>0.73871014</X><Y>0</Y><Z>-0.0249541616</Z><R00>0.614438653</R00><R01>0</R01><R02>-0.788964601</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.788964601</R20><R21>0</R21><R22>0.614438653</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX130">
+				<Properties>
+					<string name="Name">Rahmen_5</string>
+					<Vector3 name="size"><X>0.271342484</X><Y>0.34</Y><Z>0.4</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.810255297</X><Y>1.76643426</Y><Z>0</Z><R00>0.716229588</R00><R01>0</R01><R02>-0.697864727</R02><R10>-0.697864727</R10><R11>0</R11><R12>-0.716229588</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX131">
+					<Properties>
+						<string name="Name">Weld_Rahmen_5</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX130</Ref>
+						<CoordinateFrame name="C0"><X>0.936037577</X><Y>0</Y><Z>0.181814145</Z><R00>0.800284251</R00><R01>0</R01><R02>-0.599620811</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.599620811</R20><R21>0</R21><R22>0.800284251</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX132">
+				<Properties>
+					<string name="Name">Rahmen_Unten_1</string>
+					<Vector3 name="size"><X>0.0728971879</X><Y>0.364</Y><Z>0.327</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.653287517</X><Y>1.7105152</Y><Z>0</Z><R00>0.45269236</R00><R01>0</R01><R02>-0.891666769</R02><R10>-0.891666769</R10><R11>0</R11><R12>-0.45269236</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX133">
+					<Properties>
+						<string name="Name">Weld_Rahmen_Unten_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX132</Ref>
+						<CoordinateFrame name="C0"><X>0.787596716</X><Y>0</Y><Z>0.257518408</Z><R00>0.563954917</R00><R01>0</R01><R02>-0.825805577</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.825805577</R20><R21>0</R21><R22>0.563954917</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX134">
+				<Properties>
+					<string name="Name">Rahmen_Unten_2</string>
+					<Vector3 name="size"><X>0.291614526</X><Y>0.376</Y><Z>0.327</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.708551089</X><Y>1.72203772</Y><Z>0</Z><R00>0.962828155</R00><R01>0</R01><R02>-0.270114686</R02><R10>-0.270114686</R10><R11>0</R11><R12>-0.962828155</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX135">
+					<Properties>
+						<string name="Name">Weld_Rahmen_Unten_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX134</Ref>
+						<CoordinateFrame name="C0"><X>0.840911685</X><Y>0</Y><Z>0.238961874</Z><R00>0.989631603</R00><R01>0</R01><R02>-0.143629001</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.143629001</R20><R21>0</R21><R22>0.989631603</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX136">
+				<Properties>
+					<string name="Name">Rahmen_Unten_3</string>
+					<Vector3 name="size"><X>0.176283969</X><Y>0.364</Y><Z>0.327</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.864551089</X><Y>1.65653772</Y><Z>0</Z><R00>0.796836638</R00><R01>0</R01><R02>-0.604194813</R02><R10>-0.604194813</R10><R11>0</R11><R12>-0.796836638</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX137">
+					<Properties>
+						<string name="Name">Weld_Rahmen_Unten_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX136</Ref>
+						<CoordinateFrame name="C0"><X>1.00405883</X><Y>0</Y><Z>0.283786649</Z><R00>0.868131879</R00><R01>0</R01><R02>-0.496333598</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.496333598</R20><R21>0</R21><R22>0.868131879</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX138">
+				<Properties>
+					<string name="Name">Rahmen_Ringansatz</string>
+					<Vector3 name="size"><X>0.339411255</X><Y>0.358</Y><Z>0.109</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.918</X><Y>1.646</Y><Z>0</Z><R00>0.707106781</R00><R01>0</R01><R02>0.707106781</R02><R10>0.707106781</R10><R11>0</R11><R12>-0.707106781</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX139">
+					<Properties>
+						<string name="Name">Weld_Rahmen_Ringansatz</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX138</Ref>
+						<CoordinateFrame name="C0"><X>1.0584206</X><Y>0</Y><Z>0.287340098</Z><R00>0.609962677</R00><R01>0</R01><R02>0.792430144</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.792430144</R20><R21>0</R21><R22>0.609962677</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX140">
+				<Properties>
+					<string name="Name">Rahmen_Ring</string>
+					<Vector3 name="size"><X>0.224508352</X><Y>0.346</Y><Z>0.124</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.082</X><Y>1.764</Y><Z>0</Z><R00>0.890835456</R00><R01>0</R01><R02>-0.454326083</R02><R10>-0.454326083</R10><R11>0</R11><R12>-0.890835456</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX141">
+					<Properties>
+						<string name="Name">Weld_Rahmen_Ring</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX140</Ref>
+						<CoordinateFrame name="C0"><X>1.20582497</X><Y>0</Y><Z>0.149166471</Z><R00>0.942008346</R00><R01>0</R01><R02>-0.335589447</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.335589447</R20><R21>0</R21><R22>0.942008346</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX142">
+				<Properties>
+					<string name="Name">Hals</string>
+					<Vector3 name="size"><X>0.307538615</X><Y>0.376</Y><Z>0.345</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.622</X><Y>2.06</Y><Z>0</Z><R00>0.968984007</R00><R01>0</R01><R02>-0.247123438</R02><R10>-0.247123438</R10><R11>0</R11><R12>-0.968984007</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4288059298</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.08</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX143">
+					<Properties>
+						<string name="Name">Weld_Hals</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX142</Ref>
+						<CoordinateFrame name="C0"><X>-0.522123197</X><Y>0</Y><Z>0.0754974624</Z><R00>0.992769579</R00><R01>0</R01><R02>-0.120035674</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.120035674</R20><R21>0</R21><R22>0.992769579</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX144">
+				<Properties>
+					<string name="Name">Dorn_Vorne_1</string>
+					<Vector3 name="size"><X>0.364</X><Y>0.0929590481</Y><Z>0.0364776011</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.602</X><Y>1.853</Y><Z>0</Z><R00>0</R00><R01>0.196116135</R01><R02>0.980580676</R02><R10>0</R10><R11>-0.980580676</R11><R12>0.196116135</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX145">
+					<Properties>
+						<string name="Name">Weld_Dorn_Vorne_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX144</Ref>
+						<CoordinateFrame name="C0"><X>-0.475582403</X><Y>0</Y><Z>0.278186768</Z><R00>0</R00><R01>0.320995318</R01><R02>0.947080781</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.947080781</R21><R22>-0.320995318</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX146">
+				<Properties>
+					<string name="Name">Dorn_Vorne_2</string>
+					<Vector3 name="size"><X>0.364</X><Y>0.0929590481</Y><Z>0.126691023</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.522</X><Y>1.869</Y><Z>0</Z><R00>0</R00><R01>0.196116135</R01><R02>-0.980580676</R02><R10>0</R10><R11>-0.980580676</R11><R12>-0.196116135</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX147">
+					<Properties>
+						<string name="Name">Weld_Dorn_Vorne_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX146</Ref>
+						<CoordinateFrame name="C0"><X>-0.398315469</X><Y>0</Y><Z>0.251998585</Z><R00>0</R00><R01>0.320995318</R01><R02>-0.947080781</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.947080781</R21><R22>0.320995318</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX148">
+				<Properties>
+					<string name="Name">Wicklung_Oben_1</string>
+					<Vector3 name="size"><X>0.197230829</X><Y>0.412</Y><Z>0.145</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.354063191</X><Y>2.20009869</Y><Z>0</Z><R00>0.92277663</R00><R01>0</R01><R02>0.385335296</R02><R10>0.385335296</R10><R11>0</R11><R12>-0.92277663</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX149">
+					<Properties>
+						<string name="Name">Weld_Wicklung_Oben_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX148</Ref>
+						<CoordinateFrame name="C0"><X>-0.274502037</X><Y>0</Y><Z>-0.0980004877</Z><R00>0.865346082</R00><R01>0</R01><R02>0.501174778</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.501174778</R20><R21>0</R21><R22>0.865346082</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX150">
+				<Properties>
+					<string name="Name">Wicklung_Oben_2</string>
+					<Vector3 name="size"><X>0.400604543</X><Y>0.424</Y><Z>0.145</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.0870185174</X><Y>2.24360941</Y><Z>0</Z><R00>0.998490923</R00><R01>0</R01><R02>0.0549170008</R02><R10>0.0549170008</R10><R11>0</R11><R12>-0.998490923</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX151">
+					<Properties>
+						<string name="Name">Weld_Wicklung_Oben_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX150</Ref>
+						<CoordinateFrame name="C0"><X>-0.015303389</X><Y>0</Y><Z>-0.175602684</Z><R00>0.9830594</R00><R01>0</R01><R02>0.183287252</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.183287252</R20><R21>0</R21><R22>0.9830594</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX152">
+				<Properties>
+					<string name="Name">Wicklung_Oben_3</string>
+					<Vector3 name="size"><X>0.206421898</X><Y>0.412</Y><Z>0.145</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.174348539</X><Y>2.21911896</Y><Z>0</Z><R00>0.915600534</R00><R01>0</R01><R02>-0.402089123</R02><R10>-0.402089123</R10><R11>0</R11><R12>-0.915600534</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX153">
+					<Properties>
+						<string name="Name">Weld_Wicklung_Oben_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX152</Ref>
+						<CoordinateFrame name="C0"><X>0.247038879</X><Y>0</Y><Z>-0.18503956</Z><R00>0.959826602</R00><R01>0</R01><R02>-0.280593822</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.280593822</R20><R21>0</R21><R22>0.959826602</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX154">
+				<Properties>
+					<string name="Name">Wicklung_Hinten_1</string>
+					<Vector3 name="size"><X>0.436</X><Y>0.290266894</Y><Z>0.180992072</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.44</X><Y>1.9925</Y><Z>0</Z><R00>0</R00><R01>0.141810629</R01><R02>-0.989893805</R02><R10>0</R10><R11>0.989893805</R11><R12>0.141810629</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX155">
+					<Properties>
+						<string name="Name">Weld_Wicklung_Hinten_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX154</Ref>
+						<CoordinateFrame name="C0"><X>0.539709166</X><Y>0</Y><Z>0.00540979131</Z><R00>0</R00><R01>0.0129052595</R01><R02>-0.999916724</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.999916724</R21><R22>-0.0129052595</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX156">
+				<Properties>
+					<string name="Name">Wicklung_Hinten_2</string>
+					<Vector3 name="size"><X>0.436</X><Y>0.290266894</Y><Z>0.178642465</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.262</X><Y>2.018</Y><Z>0</Z><R00>0</R00><R01>0.141810629</R01><R02>0.989893805</R02><R10>0</R10><R11>0.989893805</R11><R12>-0.141810629</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX157">
+					<Properties>
+						<string name="Name">Weld_Wicklung_Hinten_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX156</Ref>
+						<CoordinateFrame name="C0"><X>0.359906872</X><Y>0</Y><Z>0.00308920281</Z><R00>0</R00><R01>0.0129052595</R01><R02>0.999916724</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.999916724</R21><R22>0.0129052595</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX158">
+				<Properties>
+					<string name="Name">Wicklung_Hinten_3</string>
+					<Vector3 name="size"><X>0.436</X><Y>0.151053916</Y><Z>0.0813616272</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.502</X><Y>1.7505</Y><Z>0</Z><R00>0</R00><R01>0.544471008</R01><R02>-0.838779662</R02><R10>0</R10><R11>0.838779662</R11><R12>0.544471008</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX159">
+					<Properties>
+						<string name="Name">Weld_Wicklung_Hinten_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX158</Ref>
+						<CoordinateFrame name="C0"><X>0.632414742</X><Y>0</Y><Z>0.237387541</Z><R00>0</R00><R01>0.43169734</R01><R02>-0.902018518</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.902018518</R21><R22>-0.43169734</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX160">
+				<Properties>
+					<string name="Name">Wicklung_Hinten_4</string>
+					<Vector3 name="size"><X>0.436</X><Y>0.151053916</Y><Z>0.326373581</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.331</X><Y>1.8615</Y><Z>0</Z><R00>0</R00><R01>0.544471008</R01><R02>0.838779662</R02><R10>0</R10><R11>0.838779662</R11><R12>-0.544471008</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX161">
+					<Properties>
+						<string name="Name">Weld_Wicklung_Hinten_4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX160</Ref>
+						<CoordinateFrame name="C0"><X>0.448522388</X><Y>0</Y><Z>0.149378439</Z><R00>0</R00><R01>0.43169734</R01><R02>0.902018518</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.902018518</R21><R22>0.43169734</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX162">
+				<Properties>
+					<string name="Name">Rille1</string>
+					<Vector3 name="size"><X>0.301796289</X><Y>0.44</Y><Z>0.029</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.302</X><Y>2.1275</Y><Z>0</Z><R00>0.265079469</R00><R01>0</R01><R02>-0.964226568</R02><R10>-0.964226568</R10><R11>0</R11><R12>-0.265079469</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4282006082</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX163">
+					<Properties>
+						<string name="Name">Weld_Rille1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX162</Ref>
+						<CoordinateFrame name="C0"><X>-0.213507045</X><Y>0</Y><Z>-0.0327260118</Z><R00>0.387272148</R00><R01>0</R01><R02>-0.921965446</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.921965446</R20><R21>0</R21><R22>0.387272148</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX164">
+				<Properties>
+					<string name="Name">Rille2</string>
+					<Vector3 name="size"><X>0.378625144</X><Y>0.44</Y><Z>0.029</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>-0.0945</X><Y>2.129</Y><Z>0</Z><R00>0.155826946</R00><R01>0</R01><R02>-0.987784371</R02><R10>-0.987784371</R10><R11>0</R11><R12>-0.155826946</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4282006082</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX165">
+					<Properties>
+						<string name="Name">Weld_Rille2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX164</Ref>
+						<CoordinateFrame name="C0"><X>-0.00793497499</X><Y>0</Y><Z>-0.0609859506</Z><R00>0.281972337</R00><R01>0</R01><R02>-0.959422535</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.959422535</R20><R21>0</R21><R22>0.281972337</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX166">
+				<Properties>
+					<string name="Name">Rille3</string>
+					<Vector3 name="size"><X>0.413348521</X><Y>0.44</Y><Z>0.029</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.131</X><Y>2.1035</Y><Z>0</Z><R00>0.106447701</R00><R01>0</R01><R02>-0.994318303</R02><R10>-0.994318303</R10><R11>0</R11><R12>-0.106447701</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4282006082</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX167">
+					<Properties>
+						<string name="Name">Weld_Rille3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX166</Ref>
+						<CoordinateFrame name="C0"><X>0.218970289</X><Y>0</Y><Z>-0.0647940013</Z><R00>0.233848864</R00><R01>0</R01><R02>-0.97227296</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.97227296</R20><R21>0</R21><R22>0.233848864</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX168">
+				<Properties>
+					<string name="Name">Rille4</string>
+					<Vector3 name="size"><X>0.424166241</X><Y>0.44</Y><Z>0.029</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.338</X><Y>1.9545</Y><Z>0</Z><R00>0.15559937</R00><R01>0</R01><R02>-0.987820245</R02><R10>-0.987820245</R10><R11>0</R11><R12>-0.15559937</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4282006082</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX169">
+					<Properties>
+						<string name="Name">Weld_Rille4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX168</Ref>
+						<CoordinateFrame name="C0"><X>0.443464647</X><Y>0</Y><Z>0.0562526136</Z><R00>0.281751292</R00><R01>0</R01><R02>-0.959487472</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.959487472</R20><R21>0</R21><R22>0.281751292</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX1">
+			<Properties>
+				<string name="Name">Handle</string>
+				<Vector3 name="size"><X>0.813802187</X><Y>0.4</Y><Z>0.291</Z></Vector3>
+				<CoordinateFrame name="CFrame"><X>-0.0945</X><Y>2.0675</Y><Z>0</Z><R00>0.991641473</R00><R01>0</R01><R02>-0.129023984</R02><R10>-0.129023984</R10><R11>0</R11><R12>-0.991641473</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+				<Color3uint8 name="Color3uint8">4279900698</Color3uint8>
+				<token name="Material">272</token>
+				<float name="Reflectance">0</float>
+				<bool name="Anchored">false</bool>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="TopSurface">3</token>
+				<token name="BottomSurface">3</token>
+				<token name="LeftSurface">0</token>
+				<token name="RightSurface">0</token>
+				<token name="FrontSurface">0</token>
+				<token name="BackSurface">0</token>
+				<token name="shape">1</token>
+			</Properties>
+		</Item>
+		<Item class="Model" referent="RBX195">
+			<Properties>
+				<string name="Name">Ring</string>
+			</Properties>
+			<Item class="Part" referent="RBX171">
+				<Properties>
+					<string name="Name">Fingerring_1</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.3</Y><Z>0.19</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.556</X><Y>1.32</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX172">
+					<Properties>
+						<string name="Name">Weld_Fingerring_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX171</Ref>
+						<CoordinateFrame name="C0"><X>1.73314968</X><Y>0</Y><Z>0.528297917</Z><R00>-0.129023984</R00><R01>0</R01><R02>0.991641473</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.991641473</R20><R21>0</R21><R22>-0.129023984</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX173">
+				<Properties>
+					<string name="Name">Fingerring_2</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.312</Y><Z>0.180497475</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.46797697</X><Y>1.54397697</Y><Z>0</Z><R00>-0.707106781</R00><R01>0</R01><R02>0.707106781</R02><R10>0.707106781</R10><R11>0</R11><R12>0.707106781</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX174">
+					<Properties>
+						<string name="Name">Weld_Fingerring_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX173</Ref>
+						<CoordinateFrame name="C0"><X>1.61696399</X><Y>0</Y><Z>0.317550151</Z><R00>-0.792430144</R00><R01>0</R01><R02>0.609962677</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.609962677</R20><R21>0</R21><R22>-0.792430144</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX175">
+				<Properties>
+					<string name="Name">Fingerring_3</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.3</Y><Z>0.142</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.244</X><Y>1.656</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX176">
+					<Properties>
+						<string name="Name">Weld_Fingerring_3</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX175</Ref>
+						<CoordinateFrame name="C0"><X>1.38040548</X><Y>0</Y><Z>0.235361864</Z><R00>-0.991641473</R00><R01>0</R01><R02>-0.129023984</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.129023984</R20><R21>0</R21><R22>-0.991641473</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX177">
+				<Properties>
+					<string name="Name">Fingerring_4</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.312</Y><Z>0.0970588745</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.990523034</X><Y>1.57347697</Y><Z>0</Z><R00>-0.707106781</R00><R01>0</R01><R02>-0.707106781</R02><R10>-0.707106781</R10><R11>0</R11><R12>0.707106781</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX178">
+					<Properties>
+						<string name="Name">Weld_Fingerring_4</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX177</Ref>
+						<CoordinateFrame name="C0"><X>1.13969466</X><Y>0</Y><Z>0.349899735</Z><R00>-0.609962677</R00><R01>0</R01><R02>-0.792430144</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.792430144</R20><R21>0</R21><R22>-0.609962677</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX179">
+				<Properties>
+					<string name="Name">Fingerring_5</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.3</Y><Z>0.072</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.873</X><Y>1.32</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX180">
+					<Properties>
+						<string name="Name">Weld_Fingerring_5</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX179</Ref>
+						<CoordinateFrame name="C0"><X>1.05585855</X><Y>0</Y><Z>0.616421297</Z><R00>0.129023984</R00><R01>0</R01><R02>-0.991641473</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.991641473</R20><R21>0</R21><R22>0.129023984</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX181">
+				<Properties>
+					<string name="Name">Fingerring_6</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.312</Y><Z>0.0815025253</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>0.985023034</X><Y>1.06102303</Y><Z>0</Z><R00>0.707106781</R00><R01>0</R01><R02>-0.707106781</R02><R10>-0.707106781</R10><R11>0</R11><R12>-0.707106781</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX182">
+					<Properties>
+						<string name="Name">Weld_Fingerring_6</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX181</Ref>
+						<CoordinateFrame name="C0"><X>1.20035948</X><Y>0</Y><Z>0.858779939</Z><R00>0.792430144</R00><R01>0</R01><R02>-0.609962677</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.609962677</R20><R21>0</R21><R22>0.792430144</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX183">
+				<Properties>
+					<string name="Name">Fingerring_7</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.3</Y><Z>0.12</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.244</X><Y>0.973</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>-1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX184">
+					<Properties>
+						<string name="Name">Weld_Fingerring_7</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX183</Ref>
+						<CoordinateFrame name="C0"><X>1.46852886</X><Y>0</Y><Z>0.912652991</Z><R00>0.991641473</R00><R01>0</R01><R02>0.129023984</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.129023984</R20><R21>0</R21><R22>0.991641473</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Part" referent="RBX185">
+				<Properties>
+					<string name="Name">Fingerring_8</string>
+					<Vector3 name="size"><X>0.33716984</X><Y>0.312</Y><Z>0.164941125</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.47347697</X><Y>1.09052303</Y><Z>0</Z><R00>0.707106781</R00><R01>0</R01><R02>0.707106781</R02><R10>0.707106781</R10><R11>0</R11><R12>-0.707106781</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">3</token>
+					<token name="BottomSurface">3</token>
+					<token name="LeftSurface">0</token>
+					<token name="RightSurface">0</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+					<token name="shape">1</token>
+				</Properties>
+				<Item class="Weld" referent="RBX186">
+					<Properties>
+						<string name="Name">Weld_Fingerring_8</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX185</Ref>
+						<CoordinateFrame name="C0"><X>1.68092445</X><Y>0</Y><Z>0.766504244</Z><R00>0.609962677</R00><R01>0</R01><R02>0.792430144</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.792430144</R20><R21>0</R21><R22>0.609962677</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX187">
+				<Properties>
+					<string name="Name">Flosse_1</string>
+					<Vector3 name="size"><X>0.324</X><Y>0.145997038</Y><Z>0.160766491</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.424</X><Y>1.7345</Y><Z>0</Z><R00>0</R00><R01>0.245522579</R01><R02>-0.969390872</R02><R10>0</R10><R11>0.969390872</R11><R12>0.245522579</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX188">
+					<Properties>
+						<string name="Name">Weld_Flosse_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX187</Ref>
+						<CoordinateFrame name="C0"><X>1.54877256</X><Y>0</Y><Z>0.134293692</Z><R00>0</R00><R01>0.1183957</R01><R02>-0.992966494</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.992966494</R21><R22>-0.1183957</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX189">
+				<Properties>
+					<string name="Name">Flosse_2</string>
+					<Vector3 name="size"><X>0.324</X><Y>0.145997038</Y><Z>0.0754643279</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.3095</X><Y>1.7635</Y><Z>0</Z><R00>0</R00><R01>0.245522579</R01><R02>0.969390872</R02><R10>0</R10><R11>0.969390872</R11><R12>-0.245522579</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX190">
+					<Properties>
+						<string name="Name">Weld_Flosse_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX189</Ref>
+						<CoordinateFrame name="C0"><X>1.43148792</X><Y>0</Y><Z>0.120309335</Z><R00>0</R00><R01>0.1183957</R01><R02>0.992966494</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>-0.992966494</R21><R22>0.1183957</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX191">
+				<Properties>
+					<string name="Name">Dorn_Unten_1</string>
+					<Vector3 name="size"><X>0.324</X><Y>0.113</Y><Z>0.076</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.198</X><Y>0.8675</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>-1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX192">
+					<Properties>
+						<string name="Name">Weld_Dorn_Unten_1</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX191</Ref>
+						<CoordinateFrame name="C0"><X>1.43652538</X><Y>0</Y><Z>1.02320627</Z><R00>0</R00><R01>0.129023984</R01><R02>-0.991641473</R02><R10>-1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.991641473</R21><R22>0.129023984</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="WedgePart" referent="RBX193">
+				<Properties>
+					<string name="Name">Dorn_Unten_2</string>
+					<Vector3 name="size"><X>0.324</X><Y>0.113</Y><Z>0.076</Z></Vector3>
+					<CoordinateFrame name="CFrame"><X>1.122</X><Y>0.8675</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>-1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Color3uint8 name="Color3uint8">4291086030</Color3uint8>
+					<token name="Material">272</token>
+					<float name="Reflectance">0.12</float>
+					<bool name="Anchored">false</bool>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanTouch">false</bool>
+					<bool name="Massless">true</bool>
+					<token name="TopSurface">0</token>
+					<token name="BottomSurface">0</token>
+					<token name="LeftSurface">3</token>
+					<token name="RightSurface">3</token>
+					<token name="FrontSurface">0</token>
+					<token name="BackSurface">0</token>
+				</Properties>
+				<Item class="Weld" referent="RBX194">
+					<Properties>
+						<string name="Name">Weld_Dorn_Unten_2</string>
+						<Ref name="Part0">RBX1</Ref>
+						<Ref name="Part1">RBX193</Ref>
+						<CoordinateFrame name="C0"><X>1.36116063</X><Y>0</Y><Z>1.03301209</Z><R00>0</R00><R01>0.129023984</R01><R02>0.991641473</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0.991641473</R21><R22>-0.129023984</R22></CoordinateFrame>
+						<CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+	</Item>
+</roblox>
