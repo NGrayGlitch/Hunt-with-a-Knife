@@ -13,10 +13,38 @@ Verlauf, schwarze Griffwicklung mit Rillen, achteckiger Fingerring.
 | --- | --- |
 | `models/Karambit.rbxmx` | Fertiges Tool zum direkten Einfügen in Roblox Studio |
 | `src/ReplicatedStorage/KarambitBuilder.lua` | ModuleScript, das das Messer per Code baut (Farben, Größe usw. einstellbar) |
+| `src/ReplicatedStorage/SkinCatalog.lua` | Liste der Messer-Skins für den Shop |
+| `src/ServerScriptService/SkinService.server.lua` | Server: verteilt die Messer, rüstet Skins aus |
+| `src/StarterPlayer/StarterPlayerScripts/SkinShopClient.client.lua` | Shop-Oberfläche |
 | `assets/StudTexture.png` | Optionale Studs-Textur für deutlich sichtbare Studs |
 | `tools/karambit/` | Export-Skript, das die `.rbxmx` aus dem Lua-Modul neu erzeugt |
 
-### In Studio benutzen
+### Skin-Shop (Testmodus: kostenlos)
+
+Jeder Spieler startet mit dem normalen Karambit (Skin „Karambit“, schlichter Stahl).
+Über den Button **Shop** unten links öffnet sich ein Fenster mit allen Skins
+(Vorschau, Name, Preis). Mit **Ausrüsten** wird das Messer sofort gegen den Skin
+getauscht, auch wenn man es gerade in der Hand hält, und bleibt nach dem Respawn erhalten.
+Der Skin „Violette Kralle“ ist das Modell oben. Im Testmodus ist alles kostenlos.
+
+Einrichten in Studio (Namen genau so übernehmen):
+
+| Datei | Wohin | Typ |
+| --- | --- | --- |
+| `src/ReplicatedStorage/KarambitBuilder.lua` | ReplicatedStorage › `KarambitBuilder` | ModuleScript |
+| `src/ReplicatedStorage/SkinCatalog.lua` | ReplicatedStorage › `SkinCatalog` | ModuleScript |
+| `src/ServerScriptService/SkinService.server.lua` | ServerScriptService › `SkinService` | Script |
+| `src/StarterPlayer/StarterPlayerScripts/SkinShopClient.client.lua` | StarterPlayer › StarterPlayerScripts › `SkinShopClient` | LocalScript |
+
+Wichtig: Im `StarterPack` darf dann **kein** Karambit liegen, der Server verteilt die Messer selbst.
+
+- Neue Skins: in `SkinCatalog.lua` einen Eintrag mit eigenen Farben ergänzen.
+- Später für Robux verkaufen: `TestModeFree = false`, pro Skin ein Developer Product
+  anlegen und die ID bei `ProductId` eintragen; die Kauf-Stelle ist in `SkinService`
+  vorbereitet (`ProcessReceipt`). Besitz und Auswahl werden noch nicht gespeichert
+  (dafür fehlt ein DataStore), nach dem Neubeitritt gilt wieder der Standard-Skin.
+
+### Nur das Messer benutzen (ohne Shop)
 
 **Variante A – Datei einfügen (am schnellsten)**
 1. Im Explorer mit Rechtsklick auf `StarterPack` → *Insert from File…*

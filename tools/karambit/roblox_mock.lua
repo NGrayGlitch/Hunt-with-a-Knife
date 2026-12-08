@@ -284,6 +284,12 @@ local CLASS_PARENTS = {
 	Weld = { "JointInstance", "Instance" },
 	StringValue = { "ValueBase", "Instance" },
 	Texture = { "Decal", "FaceInstance", "Instance" },
+	RemoteFunction = { "Instance" },
+	Humanoid = { "Instance" },
+	Player = { "Instance" },
+	Backpack = { "Instance" },
+	StarterGear = { "Instance" },
+	ModuleScript = { "LuaSourceContainer", "Instance" },
 }
 
 local Instance = {}
@@ -343,7 +349,7 @@ end
 function Instance.new(className, parent)
 	assert(CLASS_PARENTS[className], "Instance.new: class '" .. tostring(className) .. "' not supported by mock")
 	local obj = setmetatable({
-		_data = { className = className, props = {}, order = {}, children = {}, parent = nil },
+		_data = { className = className, props = {}, order = {}, children = {}, parent = nil, attributes = {} },
 	}, INST)
 	obj.Name = className
 	if parent then
@@ -401,6 +407,44 @@ end
 
 function Instance.Destroy(self)
 	self.Parent = nil
+end
+
+function Instance.SetAttribute(self, name, value)
+	rawget(self, "_data").attributes[name] = value
+end
+
+function Instance.GetAttribute(self, name)
+	return rawget(self, "_data").attributes[name]
+end
+
+function Instance.WaitForChild(self, name)
+	local child = Instance.FindFirstChild(self, name)
+	assert(child, "WaitForChild: '" .. tostring(name) .. "' fehlt (Mock wartet nicht)")
+	return child
+end
+
+function Instance.FindFirstChildOfClass(self, className)
+	for _, c in ipairs(rawget(self, "_data").children) do
+		if rawget(c, "_data").className == className then
+			return c
+		end
+	end
+	return nil
+end
+
+function Instance.Clone(self)
+	local data = rawget(self, "_data")
+	local copy = Instance.new(data.className)
+	for _, key in ipairs(data.order) do
+		copy[key] = data.props[key]
+	end
+	for k, v in pairs(data.attributes) do
+		rawget(copy, "_data").attributes[k] = v
+	end
+	for _, child in ipairs(data.children) do
+		Instance.Clone(child).Parent = copy
+	end
+	return copy
 end
 
 mock.Instance = Instance

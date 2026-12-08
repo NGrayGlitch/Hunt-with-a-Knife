@@ -524,12 +524,30 @@ end
 -- BAUEN
 ------------------------------------------------------------------------
 
+-- Farbtabelle für einen Skin: Config.Colors, überschrieben von skin.Colors.
+-- Ein Skin ist eine Tabelle wie { Name = "...", Colors = { Blade = Color3... } }
+-- (siehe SkinCatalog). Ohne Skin gelten die Farben aus Config.Colors.
+local function resolveColors(skin)
+	local colors = {}
+	for key, value in pairs(Config.Colors) do
+		colors[key] = value
+	end
+	if skin and skin.Colors then
+		for key, value in pairs(skin.Colors) do
+			colors[key] = value
+		end
+	end
+	return colors
+end
+
 -- Erzeugt alle Teile. Gibt (handle, parts) zurück.
 -- parent  : Instanz, in die die Bereichs-Modelle gelegt werden
 -- origin  : CFrame des Profils in der Welt (x/y = Profil, z = Dicke)
 -- anchored: true für statische Modelle, false für das Tool
-function KarambitBuilder.buildParts(parent, origin, anchored)
+-- skin    : optional, Skin-Tabelle mit Farben (siehe resolveColors)
+function KarambitBuilder.buildParts(parent, origin, anchored, skin)
 	local scale = Config.Scale
+	local colors = resolveColors(skin)
 	local sections = {}
 	local handle = nil
 	local parts = {}
@@ -551,7 +569,7 @@ function KarambitBuilder.buildParts(parent, origin, anchored)
 			if entry.colors then
 				colorKey = entry.colors[math.min(i, #entry.colors)]
 			end
-			part.Color = Config.Colors[colorKey]
+			part.Color = colors[colorKey]
 			part.Material = Config.Material
 			part.Reflectance = Config.Reflectance[colorKey] or 0
 			part.Anchored = anchored
@@ -580,24 +598,27 @@ function KarambitBuilder.buildParts(parent, origin, anchored)
 end
 
 -- Verankertes Modell (z. B. als Deko oder im Shop). cframe = Lage des Messers.
-function KarambitBuilder.buildModel(cframe)
+function KarambitBuilder.buildModel(cframe, skin)
 	local model = Instance.new("Model")
 	model.Name = "Karambit"
-	local handle = KarambitBuilder.buildParts(model, cframe or CFrame.new(0, 5, 0), true)
+	local handle = KarambitBuilder.buildParts(model, cframe or CFrame.new(0, 5, 0), true, skin)
 	model.PrimaryPart = handle
 	return model
 end
 
 -- Tool zum Ausrüsten. Alle Teile sind per WeldConstraint mit "Handle" verbunden.
-function KarambitBuilder.buildTool()
+function KarambitBuilder.buildTool(skin)
 	local tool = Instance.new("Tool")
 	tool.Name = "Karambit"
-	tool.ToolTip = "Karambit"
+	tool.ToolTip = (skin and skin.Name) or "Karambit"
+	if skin and skin.Id then
+		tool:SetAttribute("SkinId", skin.Id)
+	end
 	tool.RequiresHandle = true
 	tool.CanBeDropped = false
 
 	local origin = CFrame.new(0, 2, 0)
-	local handle, parts = KarambitBuilder.buildParts(tool, origin, false)
+	local handle, parts = KarambitBuilder.buildParts(tool, origin, false, skin)
 	for _, part in ipairs(parts) do
 		if part ~= handle then
 			local weld = Instance.new("WeldConstraint")
