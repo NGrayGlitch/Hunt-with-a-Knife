@@ -1,0 +1,146 @@
+---
+typ: changelog
+tags: [aufgaben]
+---
+# Changelog
+
+## 2026-12-09
+Ranis Auftrag mit 6 Punkten, alle Texte im Spiel auf Englisch:
+- **Tiere laufen im ganzen Wald** → [[Tiere im Wald]]
+  - Alle 12 Tiere in `Workspace.Tiere` laufen, grasen, picken usw. Die Animation läuft per Script.
+  - Sie bleiben im Wald und weichen Bäumen, Steinen und Mauern aus.
+  - Neu: `Mobs` (Server) und `HWKMobs` (Client), `Config.mobs`.
+  - Die beiden alten `Umherlaufen`-Scripts der Kühe liegen in `ServerStorage.Archiv_Kuh_Umherlaufen`.
+- **Kunai und Butterfly** → [[Waffen]], [[Messer-Shop]]
+  - Kunai: $150, Wurf, Fächer-Wurf als Kombo-Ende.
+  - Butterfly: $400, Nahkampf, klappt auf.
+  - Hotbar-Tasten 1–5.
+- **M1 verbessert** → [[Waffen]]
+  - Karambit-Schläge 1 und 2 drehen die Klinge um 360°.
+  - Dreh-Glanz um den Ring.
+  - Jeder Schlag hat eine neue Farbe (rot, türkis, blau, orange, grün).
+- **Sprinten** → [[Sprinten]]
+  - Ausdauer-Balken, Speed-Linien am Bildschirmrand, FOV.
+  - Arme pumpen in der Ego-Ansicht.
+  - SPRINT-Knopf am Handy.
+  - Ranis altes Sprint-Script liegt in `ServerStorage.Archiv_Sprint`.
+  - Shift-Lock ist aus (`EnableMouseLockOption`).
+- **Stats und Gym** → [[Stats]], [[Gym]]
+  - Strength, Speed, Health, Stamina (1–100) als Attribute am Spieler.
+  - Laufband → Speed, Preacher Curl → Strength.
+  - Strength erhöht den Waffen-Schaden.
+- **Stats-Menü:** grüne Kachel „Stats“ links, Fenster mit 4 Karten → [[Stats]]
+- Playtest:
+  - alle Punkte geprüft, Konsole ohne Fehler
+  - gespeichert (Version 204)
+- Offen:
+  - Stats werden nicht gespeichert (es gibt noch keinen DataStore).
+- `Kuh_Weiss` fehlt in Studio. Rani hat sie absichtlich gelöscht.
+
+## 2026-12-08
+- **Verkaufs-Fenster nach Ranis Skizze:**
+  - Fenster schmaler (380 statt 460).
+  - CANCEL grau links, SELL rot rechts.
+  - Nach SELL fliegen Gems zur Gem-Anzeige.
+  - Playtest ok, nach der Animation bleiben keine Gems liegen. Konsole ohne Fehler, gespeichert (Version 169).
+- **Verkaufs-Fenster am Animal Market** (Ranis Wunsch): Die Fläche öffnet „Sell all N animals for X gems?“ mit SELL und CANCEL, Runtergehen schließt es. Neu: `HWKClient.SellDialog` und die RemoteFunction `SellAnimals`. `SellShop.init` verkauft nicht mehr automatisch, der Server prüft den Abstand.
+- **Inspect-Fix:** Y ging auf der deutschen Tastatur nicht, weil die Y-Taste dort `KeyCode.Z` ist. Jetzt zählt der Buchstabe auf der Taste.
+- Ab jetzt sind alle Texte im Spiel auf Englisch (Ranis Wunsch).
+- Playtest geprüft:
+  - Fenster und SELL (3 Hasen → 15 Gems)
+  - OK, wenn man keine Tiere hat
+  - Fenster schließt beim Runtergehen
+  - Inspect mit der Y-Taste
+  - Konsole ohne Fehler, gespeichert (Version 168)
+- **Neue Stände nach Ranis Vorlage** (Ranis Auftrag):
+  - Knife Shop (schwarz-gelbes Dach, Messer auf der Theke) und Animal Market (blau-weißes Dach, Gems und Hase) als Kopien von Ranis Stand `Workspace.Shop`. Die 3D-Buchstaben „SHOP“ gab es nur für S, H, O und P, deshalb steht der Text als SurfaceGui-Schrift im gleichen Look auf dem Holzschild.
+  - Öffnen nur über die gestrichelte Fläche vor dem Stand, kein E mehr. Knife Shop: drauf = Fenster auf, runter = zu. Animal Market: drauf = alle Tiere verkaufen.
+  - Alte Stände in `ServerStorage.Archiv_Staende`, Ranis Vorlage unverändert in `ServerStorage.Vorlagen`.
+  - Code: `Config.inZone` (neu), `SellShop.init` (Fläche statt Prompt), `HWKClient` (Fläche statt Prompt). `KnifeShop` ist unverändert, das neue Thekenteil heißt wieder `Counter`.
+- **Inspect-Animation mit Y** für Karambit, Machete und Shuriken (Vorbild: Ranis Referenzvideo, Valorant-Inspect des Reaver-Karambits). Nochmal Y startet sie neu. Code: `WeaponAnims.*.inspect`, `HWKWeapons.inspect`.
+- Playtest: Fläche öffnet und schließt den Knife Shop, Kauf von der Fläche klappt, Animal Market verkauft (3 Hasen → 15 Gems). Inspect startet bei Y und nach erneutem Y von vorn. Konsole ohne Fehler, gespeichert (Version 161).
+- **Shop umgebaut** (Ranis Auftrag):
+  - Kachel „Skins“ und Fenster „Messer-Skins“ entfernt. `HWKSkins` liegt jetzt in `ServerStorage.Archiv_HWKSkins`.
+  - Die rote Kachel „Shop“ (jetzt mit 🛒) öffnet den neuen [[UI-Shop]] für Robux-Items. Darin steht vorerst nur „Violette Kralle“ mit Vorschau, Preis, „Ausrüsten“ und „Ablegen“.
+  - Messer gibt es nur noch am Messer-Stand (E). Das Knife-Shop-Fenster ist unverändert.
+  - Neu: `HWKClient.ItemShop`. Geändert: `HWKClient` (Kachel, Messer-Stand) und ein Kommentar in `SkinCatalog`. `SkinService` ist unverändert.
+  - Playtest mit echten Klicks ok, Konsole ohne Fehler, gespeichert (Version 153).
+- **Skin-Shop für das Karambit** (Ranis Auftrag, Material in `Materialien/Reaver Carambit Model v1`):
+  - Lila Kachel „Skins“ neben „Shop“, Fenster „Messer-Skins“ mit Karten: 3D-Vorschau, Name, Beschreibung, Preis in Robux, „Ausrüsten“ oder „Ausgerüstet“.
+  - Skins: „Karambit“ (Standard, das bisherige Modell) und „Violette Kralle“ (KarambitBuilder, auf die Größe des alten Karambits gebracht).
+  - Der Server prüft und tauscht das Messer sofort, auch in der Hand. Es gibt immer nur eins, und der Skin bleibt nach dem Respawn. Ego-Ansicht, Hotbar und Wurf zeigen den Skin.
+  - Testphase: alles gratis (`TestModeFree`). Der Robux-Kauf ist vorbereitet, aber aus. Noch kein Speichern.
+  - Neu: `SkinCatalog`, `KarambitBuilder`, `SkinService`, `HWKSkins`, Remote `EquipSkin`. Kleine Änderungen in `Main`, `KnifeShop`, `Assets`, `UIKit`, `Fx`, `HWKWeapons` und `Hotbar`.
+  - Playtest ok, Konsole ohne neue Fehler, gespeichert (Version 142). Siehe [[Skin-Shop]].
+  - **Entscheidung (Rani):** „Standard“ bleibt das bisherige Karambit.
+- **Anleitung „Am Handy testen“** in [[07_Ressourcen/Entwicklungs-Workflow]] (Abschnitt 7).
+- Rani hat den Ordner `Local Send Downloads` in `Materialien` umbenannt. Die Verweise in den Notizen sind angepasst.
+- **Fix: Schneesturm verschwand nach dem Zoomen.**
+  - **Ursache:** Roblox simuliert Partikel nur, solange ihr Teil im Bild ist. Die Schnee-Platte lag über der Kamera und rutschte beim Zoomen aus dem Bild.
+  - **Fix:** Jetzt umschließt ein großer Kasten die Kamera, und die Flocken entstehen im ganzen Kasten.
+  - Playtest ok, gespeichert (Version 138). Siehe [[Bug Schneesturm-Effekte weg nach Zoomen]].
+- **Ranis Ideen- und To-do-Liste eingetragen:** [[Ideen und To-dos 08.12.2026]] (neu), Aufgaben im [[05_Aufgaben/Backlog]] unter „Als Nächstes“, Bug als [[Bug Schneesturm-Effekte weg nach Zoomen]] (neu).
+- **Fix: UI war weg.**
+  - **Ursache:** `HWK_Spawn` (Shops und Übungspuppe) lag in Studio plötzlich in einem `Workspace.Model`. Der Server-Start brach deshalb in `SellShop.init` ab. Es gab keine `leaderstats`, und `HWKClient` wartete ewig darauf. Darum fehlten HUD, Shop-Kachel und Hotbar.
+  - **Fix:** `KnifeShop`, `SellShop`, `Dummy` und `HWKClient` suchen `HWK_Spawn` jetzt überall im Workspace. Das Model bleibt, wie es ist.
+  - Playtest ok: Die UI ist wieder da, Coins 100, keine neuen Fehler. Gespeichert (Version 133).
+  - In Studio gab es seit Version 78 neue Teile (`HWKFly`, `Lightning`, `BladeTrail`, `DevCommands`, Backup `ServerStorage.Backup_VFX_2026-12-08`). Die habe ich nicht gemacht und nicht geprüft.
+
+## 2026-12-07
+- **Alles aus dem Chat in Obsidian übertragen:** [[05_Aufgaben/Chat-Verlauf 06. bis 07.12.2026]] (neu), [[07_Ressourcen/Referenzbilder]] (neu, Ranis 3 Bilder gesichert), [[03_Luau-Wissen/Animation per Script mit Motor6D.Transform]] (neu). Im Spielkonzept stehen jetzt eine Tabelle mit allen Entscheidungen und die Namensideen. Der Workflow hat neue Abschnitte zu Mods/Plugins und zu den Erfahrungen mit dem Studio-MCP.
+- **Entscheidung:** Messer kauft man nur am Stand, nicht über die Shop-Kachel (Rani).
+- **Fortschritts-Mod** gebaut und für alle Chats installiert („⏳ Fortschritt: X %“). Siehe [[07_Ressourcen/Entwicklungs-Workflow]].
+- **Headshots, Tag/Nacht, Schneesturm, neues UI** (nach Ranis Referenzbildern):
+  - Headshot: Treffer am Kopf machen 10–20 % mehr Schaden, bei Schlägen und Würfen. Die Zahl ist rot und hat „HEADSHOT!“ darüber.
+  - Tag und Nacht: 12-Minuten-Zyklus mit Morgen- und Abenddämmerung, Wolken, großer Sonne und großem Mond.
+  - Schneesturm: Wetter-Event mit Schnee, Böen, großen Bildschirm-Flocken, Nebel und Banner mit Countdown.
+  - Shop-Fenster und HUD im Simulator-Stil: roter Kopf, bunte Zeilen mit Noppen, grüne Preis-Knöpfe, Coins groß unten links, Shop-Kachel links.
+  - Altes Client-Script in `ServerStorage.Archiv_HWK_UI`.
+  - Playtest ok:
+    - Karambit am Kopf 11–12 statt 10, Shuriken 17–18 statt 15.
+    - Uhrzeit läuft von selbst.
+    - Sturm startet auch nach Zeitplan.
+    - Keine neuen Fehler.
+  - Gespeichert (Version 78).
+  - Siehe [[Waffen]], [[Tag und Nacht]], [[Wetter-Events]], [[Messer-Shop]], [[Geld und Gems]].
+- **Karambit neu:** detailliertes Modell (Krallen-Klinge mit leuchtender Schneide, Fingerring, Griff mit Goldnieten), Rückhandgriff, eigene Schlag-Animation per Script (zwei Schläge im Wechsel, kein Asset-Upload), Trail, Glanz und Treffer-VFX in Cyan und Lila. Treffer-Logik, Schaden und Abklingzeit unverändert. Playtest ok, gespeichert (Version 61). Siehe [[Waffen]].
+- **Optik und Waffen:** Messer-Modelle neu (Karambit mit Kralle und Ring, Shuriken als Stern, Machete mit breiter Klinge). Shop-Stände mit Streifendach, Schild und Deko. Zuschlagen (Karambit, Machete) und Werfen (Shuriken) mit Funken und Schadenszahl. Übungspuppe südlich der Shops. HUD-Felder beschriftet. Playtest ok, gespeichert (Version 58). Siehe [[Waffen]].
+- **Hunt with a Knife, erster Prototyp:** zwei Shop-Stände östlich vom Spawn (Messer kaufen mit Geld, Tiere verkaufen für Gems), HUD mit Geld, Gems und Tieren, 3 Messer (Karambit gratis, Shuriken $50, Machete $250) in der Hotbar. Playtest per MCP ok, Konsole nur mit dem alten Fehler der NPC-Shops. Gespeichert (Version 54). Siehe [[Messer-Shop]], [[Verkaufs-Shop]], [[Geld und Gems]].
+- **Name: Hunt with a Knife** (Rani). Claudes Namensideen (z. B. Blade Hunters) stehen im [[01_Spiel/Spielkonzept]].
+- **Prompt Master** für alle Chats installiert.
+- Neue Grundlage: Messer-Jagd ([[01_Spiel/Spielkonzept]]). Fisch-Idee verworfen.
+- Eier AG verworfen: Notizen nach [[08_Archiv/Archiv]], in Studio alles nach `ServerStorage.Archiv_EierAG`. Playtest: keine Fehler mehr vom Eier-AG-Code, nur die Shops melden das fehlende `ServerStorage.Modules`. Gespeichert (Version 36).
+
+## 2026-12-06
+- **Werkzeuge:** Prompt-Master-Mod gebaut, Ponytail und Node.js installiert, PhotoCraft installiert und als MCP-Server eingetragen, Roblox-Studio-MCP in Claude Code eingetragen. Siehe [[07_Ressourcen/Entwicklungs-Workflow]].
+- **Recherche:** [[07_Ressourcen/Referenzspiele Chicken Farm und Steal an Egg]]
+- Erster spielbarer Prototyp in Studio (über MCP gebaut, Place gespeichert, nicht veröffentlicht)
+  - Welt: Spawnfläche + Landefeld in der Mitte, 6 Plots im Kreis
+  - Systeme: [[Währung Sternenstaub]], [[Plots und Sockel]], [[Meteoriten]], [[Tragen und Klauen]]
+- Playtest: Plot-Vergabe, Schnappen, Abstellen, Einkommen, Klauen (Fake-Besitzer), Fallenlassen beim Tod, Sockel kaufen – alles ok, Konsole ohne Fehler
+- Nicht getestet: Berührung durch echten 2. Spieler
+- **Später am Tag: Umbau auf Eier-Business** (Ranis Wunsch)
+  - Meteoriten/Klauen archiviert (Studio: `ServerStorage.Archiv_Meteoriten`, Vault: [[08_Archiv/Archiv]])
+  - Map: kleine bunte Stadt, gläsernes Firmen-Hochhaus mit goldenem Ei, Hühnerhalle mit 8 Käfigen, Mitarbeiter, Fließband, Lieferwagen
+  - Systeme: [[Geld und Eier]], [[Eierfabrik]], [[Inventar und Hotbar]], [[Shop]]
+  - Playtest per MCP: Starter-Huhn in Hotbar → Taste 1 → eingesperrt → Eier → Verkauf → Geld; Shop-Kauf (auch „zu wenig Geld“ und ungültige Eingabe), Upgrade, Inventar mit ^ (Backquote). Konsole ohne Fehler. Place gespeichert (Version 9).
+- **Bau-Palette** neben der Stadt (`Workspace.BauPalette`): Blöcke, Materialien, Bauteile, 16 Voxel-Deko-Teile auf Gras-Inseln (Stil nach Ranis Video), 16 Hühner nach Ranis Hühner-Evolution auf Karten in Seltenheitsfarben → [[Bau-Palette]]. Per Screenshot geprüft, gespeichert (Version 11).
+- **Kaufflächen statt Shop** (Ranis Entscheidung: Shop nur für Extras): grüne Fläche vor leerem Käfig kauft ein Legehuhn hinein, gelbe Fläche macht Upgrade, grau = MAX. Upgrade-Prompt entfernt, Hühner aus dem Shop genommen (altes Shop-Modul + `BuyChicken` in `ServerStorage.Archiv_Shop_Huehner`). Playtest: Gang durchlaufen kauft nichts, Kauf + Upgrade je einmal pro Betreten, ohne Geld kein Kauf, Konsole ohne Fehler.
+- **Großer Umbau** (Ranis Auftrag über die Haupt-Session):
+  - Halle viel größer (96×57), Start mit 1 Käfig. Weitere Käfige auf der Kaufplatte am nächsten Platz kaufen ($100, ×3). Rani hatte die übrigen Käfige schon gelöscht.
+  - [[Verarbeitungskette]]: Eier sichtbar durch Glasrohr und Laufbänder, 3 Mitarbeiter packen Kartons, Geld sammelt sich auf der Einsammelplattform.
+  - [[Hochhaus]] aus Stockwerken (2–10), Kauffläche an der Rückwand, +10 % pro Stockwerk.
+  - [[Rebirth]]-Knopf rechts (+50 % pro Rebirth).
+  - Neue Module `Pads`, `Chain`, `Tower`, `Rebirth`. Altes in `ServerStorage.Archiv_Halle_alt`.
+  - Playtest per MCP:
+    - Huhn per E eingesperrt, Eier laufen durch Rohr und Bänder.
+    - Mitarbeiter packen, Karton kommt an, Geld auf der Plattform eingesammelt.
+    - Käfig 2 gekauft, Huhn dafür gekauft, Stockwerk 3 gekauft.
+    - Rebirth setzt richtig zurück, Konsole ohne Fehler.
+  - Für den Test habe ich Geld per Script gesetzt.
+  - Gespeichert (Version 19).
+
+## 2026-12-05
+- Recherche: Erfolgsfaktoren, Beispiele, Benchmarks, Algorithmus, Workflow, Code-Regeln
+- Plugin Dataview installiert, Vorlagen-Ordner eingestellt
+- Vault eingerichtet (Ordnerstruktur, Vorlagen, CLAUDE.md)
