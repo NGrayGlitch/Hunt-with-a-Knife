@@ -1,0 +1,10 @@
+node_modules/
+Video/out/
+Video/dist/
+.DS_Store
+.env
+# Obsidian: lokaler Fensterzustand
+Roblox/.obsidian/workspace.json
+Roblox/.obsidian/workspaces.json
+.claude/launch.json
+.claude/settings.local.json
